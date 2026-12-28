@@ -34,7 +34,7 @@ HappyWan Prime is HappyWan Prime for higher fidelity and longer clips.
 
 - **140** prompts in this collection
 - **7** Category
-- Last updated: 2026-12-27
+- Last updated: 2026-12-28
 - apimart.ai/model/happywan-prime
 
 ## Browse by Category
